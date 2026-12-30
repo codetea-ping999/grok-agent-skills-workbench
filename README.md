@@ -4,6 +4,8 @@
 
 [日本語](README.ja.md) · [Full catalog](docs/CATALOG.en.md) · [Review protocol](docs/REVIEW.md)
 
+[Research & production supplement (5 references)](docs/RESEARCH_AND_PRODUCTION_SKILLS.md)
+
 This independent index separates four families of resources: research, software/product development, business operations, and AI/creative work. Each item has a fixed GitHub commit, source link, license evidence, service prerequisites and risk notes. The included offline planner selects a small, reviewable workflow without executing upstream code.
 
 ## Which Grok surface?
