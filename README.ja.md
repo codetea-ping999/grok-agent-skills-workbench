@@ -6,6 +6,8 @@
 
 [研究・制作・就活の補足（5件）](docs/RESEARCH_AND_PRODUCTION_SKILLS.md)
 
+[制作・UX・レビュー補足（新規7件＋重複3件参照）](docs/CREATIVE_REVIEW_SKILLS.md)
+
 調査、開発・製品、業務運用、AI・クリエイティブの4分類に整理。上流READMEをコミットSHA単位で固定し、用途、ライセンス、必要なアカウント・料金・権限を記録しています。
 
 ## Grokで使えるか
