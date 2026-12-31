@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "aris",
+      "repository": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "commit": "a8fa389fc7a5b92c9c65cb59401f3baa89ee60a0",
+      "readme_path": "README.md",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "skill_paths": [
+        "skills/research-pipeline/SKILL.md",
+        "skills/experiment-audit/SKILL.md",
+        "skills/citation-audit/SKILL.md"
+      ],
+      "grok_route": "reviewer-mcp-only",
+      "host_evidence_path": "skills/shared-references/reviewer-backends.md",
+      "summary_en": "Research review and experiment coordination; optional Grok MCP reviewer, not native Grok Bot execution.",
+      "summary_ja": "研究レビュー・実験調整。Grokは任意のMCPレビュアー経路でありBot実行ではない。",
+      "evaluation_gate": "Set compute, time and spend caps; reproduce results and verify citations; human approval before submission.",
+      "runtime_tested": false
+    },
+    {
+      "id": "geo-seo",
+      "repository": "https://github.com/zubair-trabzada/geo-seo-claude",
+      "commit": "989cae01e8ebbc42a9ec798eb9e7cb423f5ec89c",
+      "readme_path": "README.md",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "skill_paths": [
+        "geo/SKILL.md",
+        "skills/geo-audit/SKILL.md",
+        "skills/geo-citability/SKILL.md"
+      ],
+      "grok_route": "unconfirmed",
+      "host_evidence_path": "README.md",
+      "summary_en": "Website audit, structured data, crawler and citation-readiness checks for Claude Code.",
+      "summary_ja": "サイト監査、構造化データ、クローラー・引用可能性の確認。Claude Code向け。",
+      "evaluation_gate": "Only audit authorized sites; no spam, fabricated endorsements, ranking guarantees, scraping evasion or unsolicited outreach.",
+      "runtime_tested": false
+    },
+    {
+      "id": "drawio",
+      "repository": "https://github.com/Agents365-ai/drawio-skill",
+      "commit": "a0f91f2bf809014d8fa6981454a268f857fdaf3c",
+      "readme_path": "README.md",
+      "license": "LicenseRef-MITNC-1.0",
+      "license_path": "LICENSE",
+      "skill_paths": [
+        "skills/drawio-skill/SKILL.md"
+      ],
+      "grok_route": "unconfirmed",
+      "host_evidence_path": "README.md",
+      "summary_en": "Editable architecture diagrams from source definitions; offline core, optional MCP.",
+      "summary_ja": "実ソースの構成を編集可能な図解へ。オフライン中核と任意MCP。",
+      "evaluation_gate": "Use synthetic architecture; check edge semantics, manual layout preservation and license restrictions; no secret/internal topology disclosure.",
+      "runtime_tested": false
+    },
+    {
+      "id": "remotion",
+      "repository": "https://github.com/remotion-dev/skills",
+      "commit": "f5a5c35113cc558a1cadb5c2c1201adbdba368e3",
+      "readme_path": "README.md",
+      "license": "UNCONFIRMED",
+      "license_path": null,
+      "skill_paths": [
+        "skills/remotion-best-practices/SKILL.md",
+        "skills/remotion-render/SKILL.md",
+        "skills/remotion-license/SKILL.md"
+      ],
+      "grok_route": "build-documented",
+      "host_evidence_path": "README.md",
+      "summary_en": "Agent-assisted React-based video workflows; Grok Build listed by upstream.",
+      "summary_ja": "Reactによる動画制作支援。上流READMEはGrok Buildを明記。",
+      "evaluation_gate": "Use rights-cleared assets, silent demo; inspect render/frame/audio sync separately; no purchase, external upload or account change.",
+      "runtime_tested": false
+    },
+    {
+      "id": "asu",
+      "repository": "https://github.com/Hisn00w/ASu-skills",
+      "commit": "6317cace32d0dc63c5e785ab34a6415c6f47e65d",
+      "readme_path": "README.md",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "skill_paths": [
+        "skills/job-match/SKILL.md",
+        "skills/make-resume/SKILL.md",
+        "skills/job-apply/SKILL.md"
+      ],
+      "grok_route": "unconfirmed",
+      "host_evidence_path": "README.md",
+      "summary_en": "Career preparation: job matching, resumes, interviews and application workflows.",
+      "summary_ja": "求人比較、履歴書、面接、応募フロー。",
+      "evaluation_gate": "Use fictitious profile; never invent credentials; keep PII local; do not send applications or contact employers without explicit approval.",
+      "runtime_tested": false
+    }
+  ]
+}

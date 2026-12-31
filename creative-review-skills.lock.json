@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "animation-engine",
+      "repository": "https://github.com/nocodehack/animation-engine",
+      "commit": "6f317821e63c1afcaac873d3973aebe5cab3b87d",
+      "readme_path": "README.md",
+      "license": "Apache-2.0",
+      "license_path": "LICENSE",
+      "skill_paths": [
+        ".agents/skills/animation-engine/SKILL.md",
+        ".claude/skills/animation-engine/SKILL.md"
+      ],
+      "grok_route": "unconfirmed",
+      "host_evidence_path": "README.md",
+      "summary_en": "Python + ModernGL vertical short animation; Python/GPU/FFmpeg, optional ElevenLabs voice API; installer changes agent skill dirs. Apache-2.0 plus NOTICE, Fredoka font OFL; independent asset/audio permissions.",
+      "summary_ja": "Python＋ModernGL縦動画。GPU・FFmpeg・音声API等、導入で環境変更。素材・音声・フォント別権利。",
+      "evaluation_gate": "Only silent own-shape fixture; no voice, music, remote service, installer or account changes. Verify frame count and movement with visual checks.",
+      "runtime_tested": false
+    },
+    {
+      "id": "illustrate",
+      "repository": "https://github.com/boraiks/illustrate",
+      "commit": "6f4b1f7e9afbd5b5cf56501f991988fad8874f07",
+      "readme_path": "README.md",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "skill_paths": [
+        "SKILL.md"
+      ],
+      "grok_route": "unconfirmed",
+      "host_evidence_path": "README.md",
+      "summary_en": "Interactive educational cutaway diagrams, Python 3, Chrome/Edge; upstream acknowledges approximate shapes, one small system per page, not engineering CAD. Bundled Three.js MIT, font OFL.",
+      "summary_ja": "教育用の対話式断面図。形状は推定、厳密CADではない。Python3・ブラウザ。",
+      "evaluation_gate": "Use harmless everyday objects; separate measured and estimated facts; no safety-critical technical advice or protected media.",
+      "runtime_tested": false
+    },
+    {
+      "id": "archlayers-skill",
+      "repository": "https://github.com/wei-yuming/archlayers-skill",
+      "commit": "e3a67700c3daf80f87696ede53f27c3e2496ac2f",
+      "readme_path": "README.md",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "skill_paths": [
+        "skills/archlayers/SKILL.md"
+      ],
+      "grok_route": "unconfirmed",
+      "host_evidence_path": "README.md",
+      "summary_en": "Editable architecture drawings from JSON; Node 20+, Chrome/Chromium for PNG, fonts and npm dependencies; layout JSON authoritative, direct draw.io edits not synchronized back automatically.",
+      "summary_ja": "JSONから編集可能な構成図。Node20＋、PNGはブラウザ。draw.io手修正は自動逆同期しない。",
+      "evaluation_gate": "Synthetic architecture only, compare each node and edge, preserve editable source and validate export, no internal topology/data.",
+      "runtime_tested": false
+    },
+    {
+      "id": "iris",
+      "repository": "https://github.com/JLSteenwyk/iris",
+      "commit": "893cf1bdb83708a56e788ed7a5b46e806cbc55fa",
+      "readme_path": "README.md",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "skill_paths": [
+        "skills/iris/SKILL.md",
+        "skills/verify-evidence/SKILL.md",
+        "skills/review-figure/SKILL.md"
+      ],
+      "grok_route": "build-install-documented",
+      "host_evidence_path": "README.md",
+      "summary_en": "Scientific plotting and visual QA; README lists Grok Build install only, discovery verified upstream for three other clients; Python >=3.12 demo and plotting dependencies. Style-memory feature needs user control.",
+      "summary_ja": "科学可視化・レビュー。Grok Build導入記載のみ、実動未確認。Python3.12以上のデモ、描画依存、スタイル記憶。",
+      "evaluation_gate": "Use synthetic numerical data with exact axes/units/sample size and uncertainty; never invent findings or save user profile preferences without authorization.",
+      "runtime_tested": false
+    },
+    {
+      "id": "not-just-x",
+      "repository": "https://github.com/farrashaykar/not-just-x",
+      "commit": "11db670249015d446b14d09750a1e2bc47a5e746",
+      "readme_path": "README.md",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "skill_paths": [
+        "skills/not-just-x/SKILL.md"
+      ],
+      "grok_route": "unconfirmed",
+      "host_evidence_path": "README.md",
+      "summary_en": "Editing AI-style prose and preserving claims; Node >=20 CLI, plain Markdown alternative; Japanese beta, no evidence of native Grok integration. Not a detector guarantee.",
+      "summary_ja": "文章の冗長さ・定型表現の修正、事実保持。日本語はβ、Node20またはMarkdown。",
+      "evaluation_gate": "Keep facts/citations, author voice and disclosure duties; no impersonation or evasion of academic/authorship rules.",
+      "runtime_tested": false
+    },
+    {
+      "id": "better-microcopy",
+      "repository": "https://github.com/rileycx/better-microcopy",
+      "commit": "f9b2acd00367720aee73ebc77cc2619f1fd75f0e",
+      "readme_path": "README.md",
+      "license": "0BSD",
+      "license_path": "LICENSE",
+      "skill_paths": [
+        "skills/better-microcopy/SKILL.md"
+      ],
+      "grok_route": "unconfirmed",
+      "host_evidence_path": "README.md",
+      "summary_en": "UI labels and error messages grounded in action semantics; Markdown, optional Python 3.9+ upstream offline benchmark. English tasks and model scoring do not prove human Japanese usability.",
+      "summary_ja": "UI文言・実際の動作との整合。上流の英文モデル評価は日本語ユーザー評価ではない。",
+      "evaluation_gate": "Test Japanese synthetic dialogs against actual handler semantics, destructive action scope, cost/refund and accessibility; no dark patterns.",
+      "runtime_tested": false
+    },
+    {
+      "id": "skillblock",
+      "repository": "https://github.com/chen9965/skillblock",
+      "commit": "58bbed975d1fc50819ddf9be045de63ab7d68cdb",
+      "readme_path": "README.md",
+      "license": "MIT",
+      "license_path": "LICENSE",
+      "skill_paths": [
+        "skills/skillblock/SKILL.md"
+      ],
+      "grok_route": "unconfirmed",
+      "host_evidence_path": "README.md",
+      "summary_en": "Review evidence for unwanted promotion in skills; agent file access and Node >=20 companion, remote install requires Git. Cleanup/restore may modify files; no extra key does not imply no model costs.",
+      "summary_ja": "スキル内の強制宣伝・紹介リンクのレビュー。Node20＋、リモート導入はGit。削除操作は変更を伴う。",
+      "evaluation_gate": "Read-only inspection on synthetic fixture; report exact file/line; preserve legitimate attribution and security controls. Not a security guarantee, malware scanner, or detection-evasion tool. Never delete/modify globally or install automatically.",
+      "runtime_tested": false
+    }
+  ],
+  "cross_references": [
+    {
+      "id": "cinematic-scroll",
+      "repository": "https://github.com/Motionsites-AI/cinematic-scroll",
+      "commit": "31a0f83770e50f689eb3f6c6cd28430b2f31a47f",
+      "existing_catalog": "creative / motion reference; no second install entry"
+    },
+    {
+      "id": "walk-in-skill",
+      "repository": "https://github.com/Motionsites-AI/walk-in-skill",
+      "commit": "3c0a01d89f0ec4271a84c0161820b5b84316f33b",
+      "existing_catalog": "creative-coding-workbench"
+    },
+    {
+      "id": "viral-hook-launch",
+      "repository": "https://github.com/atharvamhaske/viral-hook-launch",
+      "commit": "4c0f911eece3c30f50e7cc319107abd6c1c968b6",
+      "existing_catalog": "ad-creative-workbench"
+    }
+  ]
+}
